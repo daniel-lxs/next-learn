@@ -1,20 +1,31 @@
+:root {
+  --pink-hot: #ff4fa1;
+  --pink-soft: #ff93c1;
+  --pink-bg-top: #fff7fb;
+  --pink-bg-mid: #ffd5ea;
+  --pink-bg-bottom: #ffc0df;
+  --ink: #4f1b43;
+  --ink-soft: #7c466f;
+  --ink-muted: #8a4e79;
+}
+
 html,
 body {
   padding: 0;
   margin: 0;
   font-family:
-    Inter,
-    -apple-system,
-    BlinkMacSystemFont,
-    Segoe UI,
-    Roboto,
-    Oxygen,
-    Ubuntu,
-    Cantarell,
-    Fira Sans,
-    Droid Sans,
-    Helvetica Neue,
+    'Avenir Next',
+    'Segoe UI',
+    'Trebuchet MS',
     sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0) 28%),
+    linear-gradient(
+      180deg,
+      var(--pink-bg-top) 0%,
+      var(--pink-bg-mid) 48%,
+      var(--pink-bg-bottom) 100%
+    );
 }
 
 a {
