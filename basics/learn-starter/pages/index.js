@@ -1,131 +1,121 @@
 import Head from 'next/head';
+import Image from 'next/image';
 import styles from '../styles/Home.module.css';
 
 export default function Home() {
   return (
     <div className={styles.container}>
       <Head>
-        <title>Create Next App</title>
+        <title>Pink Next Starter</title>
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
-      <main>
-        <h1 className={styles.title}>
-          Welcome to <a href="https://nextjs.org">Next.js!</a>
-        </h1>
+      <main className={styles.main}>
+        <div className={styles.hero}>
+          <p className={styles.eyebrow}>Simple server, brighter mood</p>
+          <h1 className={styles.title}>
+            Simple Next.js,
+            <span className={styles.titleAccent}> now in pink.</span>
+          </h1>
 
-        <p className={styles.description}>
-          Get started by editing <code>pages/index.js</code>
-        </p>
+          <p className={styles.description}>
+            A softer starter page with a candy-colored glow, cleaner spacing,
+            and quick links for the next thing you want to build.
+          </p>
+
+          <p className={styles.codeCallout}>
+            Start editing <code>pages/index.js</code> to keep shaping it.
+          </p>
+
+          <div className={styles.actions}>
+            <a
+              href="https://nextjs.org/docs"
+              className={styles.primaryAction}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read the docs
+            </a>
+            <a
+              href="https://nextjs.org/learn"
+              className={styles.secondaryAction}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Start learning
+            </a>
+          </div>
+        </div>
+
+        <div className={styles.sectionHeading}>
+          <p className={styles.sectionEyebrow}>Next steps</p>
+          <h2 className={styles.sectionTitle}>Pick a direction</h2>
+        </div>
 
         <div className={styles.grid}>
-          <a href="https://nextjs.org/docs" className={styles.card}>
+          <a
+            href="https://nextjs.org/docs"
+            className={styles.card}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <p className={styles.cardLabel}>Build faster</p>
             <h3>Documentation &rarr;</h3>
-            <p>Find in-depth information about Next.js features and API.</p>
+            <p>Reference the framework APIs and patterns as your app grows.</p>
           </a>
 
-          <a href="https://nextjs.org/learn" className={styles.card}>
+          <a
+            href="https://nextjs.org/learn"
+            className={styles.card}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <p className={styles.cardLabel}>Level up</p>
             <h3>Learn &rarr;</h3>
-            <p>Learn about Next.js in an interactive course with quizzes!</p>
+            <p>Work through the guided course when you want more structure.</p>
           </a>
 
           <a
             href="https://github.com/vercel/next.js/tree/canary/examples"
             className={styles.card}
+            target="_blank"
+            rel="noopener noreferrer"
           >
+            <p className={styles.cardLabel}>Steal ideas</p>
             <h3>Examples &rarr;</h3>
-            <p>Discover and deploy boilerplate example Next.js projects.</p>
+            <p>Browse real starter patterns for dashboards, blogs, and more.</p>
           </a>
 
           <a
             href="https://vercel.com/import?filter=next.js&utm_source=create-next-app&utm_medium=default-template&utm_campaign=create-next-app"
             className={styles.card}
+            target="_blank"
+            rel="noopener noreferrer"
           >
+            <p className={styles.cardLabel}>Ship later</p>
             <h3>Deploy &rarr;</h3>
-            <p>
-              Instantly deploy your Next.js site to a public URL with Vercel.
-            </p>
+            <p>Turn this bright little starter into a live site when ready.</p>
           </a>
         </div>
       </main>
 
-      <footer>
+      <footer className={styles.footer}>
         <a
           href="https://vercel.com?utm_source=create-next-app&utm_medium=default-template&utm_campaign=create-next-app"
+          className={styles.footerLink}
           target="_blank"
           rel="noopener noreferrer"
         >
           Powered by{' '}
-          <img src="/vercel.svg" alt="Vercel" className={styles.logo} />
+          <Image
+            src="/vercel.svg"
+            alt="Vercel"
+            className={styles.logo}
+            width={72}
+            height={16}
+          />
         </a>
       </footer>
-
-      <style jsx>{`
-        main {
-          padding: 5rem 0;
-          flex: 1;
-          display: flex;
-          flex-direction: column;
-          justify-content: center;
-          align-items: center;
-        }
-        footer {
-          width: 100%;
-          height: 100px;
-          border-top: 1px solid #eaeaea;
-          display: flex;
-          justify-content: center;
-          align-items: center;
-        }
-        footer img {
-          margin-left: 0.5rem;
-        }
-        footer a {
-          display: flex;
-          justify-content: center;
-          align-items: center;
-          text-decoration: none;
-          color: inherit;
-        }
-        code {
-          background: #fafafa;
-          border-radius: 5px;
-          padding: 0.75rem;
-          font-size: 1.1rem;
-          font-family:
-            Menlo,
-            Monaco,
-            Lucida Console,
-            Liberation Mono,
-            DejaVu Sans Mono,
-            Bitstream Vera Sans Mono,
-            Courier New,
-            monospace;
-        }
-      `}</style>
-
-      <style jsx global>{`
-        html,
-        body {
-          padding: 0;
-          margin: 0;
-          font-family:
-            -apple-system,
-            BlinkMacSystemFont,
-            Segoe UI,
-            Roboto,
-            Oxygen,
-            Ubuntu,
-            Cantarell,
-            Fira Sans,
-            Droid Sans,
-            Helvetica Neue,
-            sans-serif;
-        }
-        * {
-          box-sizing: border-box;
-        }
-      `}</style>
     </div>
   );
 }
